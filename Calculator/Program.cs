@@ -32,7 +32,6 @@
                     "1: Да");
 
                 next = int.Parse(Console.ReadLine());
-                Console.Clear();
             }
             while (next > 0);
         }
